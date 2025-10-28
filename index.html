@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>QR코드 보안 인식</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .hero {
+      font-size: 2.5em;
+      font-weight: bold;
+      color: #ff4444;
+      margin-bottom: 20px;
+    }
+    .image {
+      margin: 20px 0;
+    }
+    .image img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      filter: grayscale(90%) brightness(75%) contrast(130%);
+      box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    }
+    .message {
+      font-size: 1.2em;
+      margin-top: 30px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    당신의 정보가<br>방금 탈취당했습니다.
+  </div>
+  <div class="image">
+    <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&w=800&q=80" alt="해커 이미지" />
+  </div>
+  <div class="message">
+    하지만 걱정 마세요.<br />
+    이건 실제 공격이 아니라,<br />
+    <strong>QR코드 보안 인식</strong>을 위한 훈련입니다.<br /><br />
+    무심코 QR코드를 스캔하는 것은 <br />
+    실제로 <strong>개인정보 유출</strong>로 이어질 수 있습니다.
+  </div>
+</body>
+</html>
